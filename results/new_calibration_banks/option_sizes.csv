@@ -1,0 +1,25 @@
+dataset,point,options,feature,size,median
+Adult,L3,all options,education-num,531,5
+Adult,L3,all options,hours-per-week,531,9
+Adult,L3,cheapest option,education-num,531,5
+Adult,L3,cheapest option,hours-per-week,531,1
+Adult,L2,all options,education-num,263,4
+Adult,L2,all options,hours-per-week,263,1.5
+Adult,L2,cheapest option,education-num,263,4
+Adult,L2,cheapest option,hours-per-week,263,0
+Adult,L1,all options,education-num,53,2
+Adult,L1,all options,hours-per-week,53,1.5
+Adult,L1,cheapest option,education-num,53,2
+Adult,L1,cheapest option,hours-per-week,53,0
+SGC,L3,all options,laufzeit,38,3
+SGC,L3,all options,sparkont,38,3
+SGC,L3,cheapest option,laufzeit,38,0
+SGC,L3,cheapest option,sparkont,38,3
+SGC,L1,all options,laufzeit,25,3
+SGC,L1,all options,sparkont,25,0
+SGC,L1,cheapest option,laufzeit,25,0
+SGC,L1,cheapest option,sparkont,25,0
+SGC,L2,all options,laufzeit,25,3
+SGC,L2,all options,sparkont,25,0
+SGC,L2,cheapest option,laufzeit,25,0
+SGC,L2,cheapest option,sparkont,25,0

@@ -1,0 +1,11 @@
+comparison,method,both,first_only,second_only,neither,cost_decreases,cost_increases
+budget,DIRECT,96,2,18,1309,13,9
+budget,RSC,96,2,18,1309,11,10
+generation,DIRECT,111,3,66,1245,19,71
+generation,RSC,111,3,66,1245,23,65
+regenerated_cap,DIRECT,173,4,1,1247,78,15
+regenerated_cap,RSC,173,4,1,1247,74,20
+archived_cap,DIRECT,110,4,0,1311,12,8
+archived_cap,RSC,110,4,0,1311,8,5
+alternative_action_policy,DIRECT,14,160,0,1251,12,2
+alternative_action_policy,RSC,14,160,0,1251,12,2

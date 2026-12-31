@@ -1,0 +1,9 @@
+dataset,limit,eligible,empty_pools,cap_binds,issued_mean,issued_min,issued_max,larger_mean,larger_min,larger_max,cheaper_mean,cheaper_min,cheaper_max
+Adult,C50/199,600,567,0,5.3,4,6,1.7,0,3,0,0,0
+Adult,L1,600,567,0,5.3,4,6,1.7,0,3,0,0,0
+Adult,L2,600,494,2,26.3,24,28,2.5,1,5,0.3,0,2
+Adult,L3,600,333,80,53.1,50,56,22,19,26,8.1,6,11
+SGC,C50/199,225,164,56,2.4,2,3,0.5,0,2,0.2,0,1
+SGC,L1,225,164,58,2.5,2,3,0.2,0,1,0,0,0
+SGC,L2,225,157,63,2.5,2,3,0.2,0,1,0,0,0
+SGC,L3,225,136,86,3.8,3,5,0.5,0,3,0,0,0

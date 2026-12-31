@@ -1,0 +1,265 @@
+{
+  "split_and_tuning_seed": 20261110,
+  "master_seed": 20261111,
+  "datasets": {
+    "2": {
+      "id": 2,
+      "name": "Adult",
+      "source_period": "1994",
+      "expected_rows": 48842,
+      "expected_favorable": 11687,
+      "exclude": [
+        "fnlwgt",
+        "education"
+      ],
+      "numerical": [
+        "age",
+        "capital-gain",
+        "capital-loss",
+        "hours-per-week"
+      ],
+      "ordered": [
+        "education-num"
+      ],
+      "nominal": [
+        "workclass",
+        "marital-status",
+        "occupation",
+        "relationship",
+        "race",
+        "sex",
+        "native-country"
+      ],
+      "mutable": {
+        "education-num": "nondecreasing",
+        "hours-per-week": "either_direction"
+      },
+      "ordinal_cost_levels": {
+        "education-num": 16
+      },
+      "target_rule": "strip_whitespace_and_terminal_period_then_income_equals_>50K"
+    },
+    "573": {
+      "id": 573,
+      "name": "South German Credit",
+      "source_period": "1973-1975",
+      "expected_rows": 1000,
+      "expected_favorable": 700,
+      "numerical": [
+        "laufzeit",
+        "hoehe",
+        "alter"
+      ],
+      "ordered": [
+        "sparkont",
+        "rate",
+        "wohnzeit",
+        "bishkred"
+      ],
+      "nominal": [
+        "laufkont",
+        "moral",
+        "verw",
+        "beszeit",
+        "famges",
+        "buerge",
+        "verm",
+        "weitkred",
+        "wohn",
+        "beruf",
+        "pers",
+        "telef",
+        "gastarb"
+      ],
+      "mutable": {
+        "hoehe": "nonincreasing",
+        "sparkont": "nondecreasing_known_codes_2_to_5"
+      },
+      "factual_unknown_freezes": {
+        "sparkont": [
+          1
+        ]
+      },
+      "ordinal_cost_levels": {
+        "sparkont": 4
+      },
+      "target_rule": "kredit_unchanged"
+    },
+    "350": {
+      "id": 350,
+      "name": "Default of Credit Card Clients",
+      "source_period": "2005; histories April-September",
+      "expected_rows": 30000,
+      "expected_favorable": 23364,
+      "exclude": [
+        "ID"
+      ],
+      "numerical": [
+        "X1",
+        "X5",
+        "X12",
+        "X13",
+        "X14",
+        "X15",
+        "X16",
+        "X17",
+        "X18",
+        "X19",
+        "X20",
+        "X21",
+        "X22",
+        "X23"
+      ],
+      "ordered": [],
+      "nominal": [
+        "X2",
+        "X3",
+        "X4",
+        "X6",
+        "X7",
+        "X8",
+        "X9",
+        "X10",
+        "X11"
+      ],
+      "mutable": {
+        "X1": "either_direction",
+        "X12": "either_direction",
+        "X13": "either_direction",
+        "X14": "either_direction",
+        "X15": "either_direction",
+        "X16": "either_direction",
+        "X17": "either_direction",
+        "X18": "either_direction",
+        "X19": "either_direction",
+        "X20": "either_direction",
+        "X21": "either_direction",
+        "X22": "either_direction",
+        "X23": "either_direction"
+      },
+      "target_rule": "1_minus_Y",
+      "monthly_order": [
+        "September",
+        "August",
+        "July",
+        "June",
+        "May",
+        "April"
+      ],
+      "aliases": {
+        "X1": "LIMIT_BAL",
+        "X2": "SEX",
+        "X3": "EDUCATION",
+        "X4": "MARRIAGE",
+        "X5": "AGE",
+        "X6": "PAY_0",
+        "X7": "PAY_2",
+        "X8": "PAY_3",
+        "X9": "PAY_4",
+        "X10": "PAY_5",
+        "X11": "PAY_6",
+        "X12": "BILL_AMT1",
+        "X13": "BILL_AMT2",
+        "X14": "BILL_AMT3",
+        "X15": "BILL_AMT4",
+        "X16": "BILL_AMT5",
+        "X17": "BILL_AMT6",
+        "X18": "PAY_AMT1",
+        "X19": "PAY_AMT2",
+        "X20": "PAY_AMT3",
+        "X21": "PAY_AMT4",
+        "X22": "PAY_AMT5",
+        "X23": "PAY_AMT6"
+      }
+    }
+  },
+  "learners": {
+    "RF": {
+      "grid_order": [
+        "max_depth",
+        "min_samples_leaf",
+        "max_features"
+      ],
+      "grid": {
+        "max_depth": [
+          6,
+          12
+        ],
+        "min_samples_leaf": [
+          5,
+          20
+        ],
+        "max_features": [
+          "sqrt",
+          0.5
+        ]
+      },
+      "fixed": {
+        "n_estimators": 100,
+        "criterion": "gini",
+        "bootstrap": true,
+        "class_weight": null,
+        "warm_start": false
+      }
+    },
+    "HGB": {
+      "grid_order": [
+        "learning_rate",
+        "max_leaf_nodes",
+        "l2_regularization"
+      ],
+      "grid": {
+        "learning_rate": [
+          0.05,
+          0.1
+        ],
+        "max_leaf_nodes": [
+          15,
+          31
+        ],
+        "l2_regularization": [
+          0,
+          1
+        ]
+      },
+      "fixed": {
+        "max_iter": 100,
+        "min_samples_leaf": 20,
+        "max_bins": 255,
+        "early_stopping": false,
+        "class_weight": null,
+        "categorical_features": null
+      }
+    }
+  },
+  "first_stage": {
+    "proposal_models": 20,
+    "calibration_models": 99,
+    "query_limit": 100,
+    "attempt_limit": 5000,
+    "changed_feature_limit": 3,
+    "retained_candidates": 100
+  },
+  "evaluation": {
+    "master_seed": 20261116,
+    "seed_key": "455357415f44455343524950544956455f434f4e4649524d4154494f4e5f5634",
+    "calibration_models": 199,
+    "evaluation_models": 600,
+    "proposal_budget": 2000,
+    "pool_cap": 50,
+    "alpha": 0.05,
+    "delta": 0.05,
+    "proposal_survival_threshold": 0.95
+  },
+  "new_banks": {
+    "seed_key": "4b42535f52315f504f53545f5245564945575f5631",
+    "banks": 10,
+    "models": 199,
+    "repartitions": 2000
+  },
+  "full_pipeline": {
+    "seed_key": "4b42535f52315f504f53545f5245564945575f5631",
+    "calibration_models": 199,
+    "evaluation_models": 600
+  }
+}

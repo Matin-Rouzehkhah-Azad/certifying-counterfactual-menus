@@ -1,0 +1,25 @@
+dataset,learner,evaluation_law,candidates,count,mean_margin_shift,share_shifted_down
+Adult,RF,Q1,all candidates,978,-0.1296749192,1
+Adult,RF,Q1,options of the DIRECT menus,145,-0.1490050268,1
+Adult,RF,Q2,all candidates,978,-0.01931811349,0.7044989775
+Adult,RF,Q2,options of the DIRECT menus,145,-0.03865358257,1
+Adult,RF,Q3,all candidates,978,-0.03807346375,0.8732106339
+Adult,RF,Q3,options of the DIRECT menus,145,-0.005851206872,0.5931034483
+Adult,HGB,Q1,all candidates,747,-0.1571716888,1
+Adult,HGB,Q1,options of the DIRECT menus,184,-0.1546846025,1
+Adult,HGB,Q2,all candidates,747,-0.03829449816,0.9116465863
+Adult,HGB,Q2,options of the DIRECT menus,184,-0.0386633043,0.972826087
+Adult,HGB,Q3,all candidates,747,0.0004690284551,0.4631860776
+Adult,HGB,Q3,options of the DIRECT menus,184,0.0009452396078,0.4510869565
+SGC,RF,Q1,all candidates,140,-0.08485042263,1
+SGC,RF,Q1,options of the DIRECT menus,4,-0.08247041693,1
+SGC,RF,Q2,all candidates,140,-0.006415763239,0.6785714286
+SGC,RF,Q2,options of the DIRECT menus,4,-0.01478713103,1
+SGC,RF,Q3,all candidates,140,0.002053515618,0.4
+SGC,RF,Q3,options of the DIRECT menus,4,-0.01206460898,1
+SGC,HGB,Q1,all candidates,420,-0.07796289021,1
+SGC,HGB,Q1,options of the DIRECT menus,1,-0.04815629316,1
+SGC,HGB,Q2,all candidates,420,-0.01894432398,0.6714285714
+SGC,HGB,Q2,options of the DIRECT menus,1,-0.005288779433,1
+SGC,HGB,Q3,all candidates,420,-0.02729885751,0.8761904762
+SGC,HGB,Q3,options of the DIRECT menus,1,-0.03521721233,1
